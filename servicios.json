@@ -1,0 +1,4 @@
+[{"nombre":"Alojamiento de aplicaciones","modelo":"PaaS","descripcion":"Despliega código sin administrar todo el sistema."},
+{"nombre":"Almacenamiento de objetos","modelo":"IaaS","descripcion":"Conserva archivos con acceso controlado."},
+{"nombre":"Correo institucional","modelo":"SaaS","descripcion":"Aplicación completa accesible desde navegador."},
+{"nombre":"Base de datos administrada","modelo":"PaaS","descripcion":"Permite almacenar, organizar y consultar información sin administrar directamente la infraestructura de la base de datos."}]
